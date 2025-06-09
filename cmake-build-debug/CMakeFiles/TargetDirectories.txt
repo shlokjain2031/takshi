@@ -1,0 +1,3 @@
+/Users/shlokjain/CLionProjects/takshi/cmake-build-debug/CMakeFiles/takshi.dir
+/Users/shlokjain/CLionProjects/takshi/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/shlokjain/CLionProjects/takshi/cmake-build-debug/CMakeFiles/rebuild_cache.dir
