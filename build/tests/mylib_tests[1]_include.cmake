@@ -1,0 +1,5 @@
+if(EXISTS "/Users/shlokjain/takshi/build/tests/mylib_tests[1]_tests.cmake")
+  include("/Users/shlokjain/takshi/build/tests/mylib_tests[1]_tests.cmake")
+else()
+  add_test(mylib_tests_NOT_BUILT mylib_tests_NOT_BUILT)
+endif()

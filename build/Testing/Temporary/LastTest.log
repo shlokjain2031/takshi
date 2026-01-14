@@ -1,0 +1,192 @@
+Start testing: Jan 14 17:52 IST
+----------------------------------------------------------
+1/7 Testing: VersionTest.HasCorrectVersion
+1/7 Test: VersionTest.HasCorrectVersion
+Command: "/Users/shlokjain/takshi/build/tests/mylib_tests" "--gtest_filter=VersionTest.HasCorrectVersion" "--gtest_also_run_disabled_tests"
+Directory: /Users/shlokjain/takshi/build/tests
+"VersionTest.HasCorrectVersion" start time: Jan 14 17:52 IST
+Output:
+----------------------------------------------------------
+Running main() from /Users/shlokjain/takshi/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = VersionTest.HasCorrectVersion
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VersionTest
+[ RUN      ] VersionTest.HasCorrectVersion
+[       OK ] VersionTest.HasCorrectVersion (0 ms)
+[----------] 1 test from VersionTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"VersionTest.HasCorrectVersion" end time: Jan 14 17:52 IST
+"VersionTest.HasCorrectVersion" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/7 Testing: BasicContainerTest.DefaultConstruction
+2/7 Test: BasicContainerTest.DefaultConstruction
+Command: "/Users/shlokjain/takshi/build/tests/mylib_tests" "--gtest_filter=BasicContainerTest.DefaultConstruction" "--gtest_also_run_disabled_tests"
+Directory: /Users/shlokjain/takshi/build/tests
+"BasicContainerTest.DefaultConstruction" start time: Jan 14 17:52 IST
+Output:
+----------------------------------------------------------
+Running main() from /Users/shlokjain/takshi/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BasicContainerTest.DefaultConstruction
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BasicContainerTest
+[ RUN      ] BasicContainerTest.DefaultConstruction
+[       OK ] BasicContainerTest.DefaultConstruction (0 ms)
+[----------] 1 test from BasicContainerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BasicContainerTest.DefaultConstruction" end time: Jan 14 17:52 IST
+"BasicContainerTest.DefaultConstruction" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/7 Testing: BasicContainerTest.ValueConstruction
+3/7 Test: BasicContainerTest.ValueConstruction
+Command: "/Users/shlokjain/takshi/build/tests/mylib_tests" "--gtest_filter=BasicContainerTest.ValueConstruction" "--gtest_also_run_disabled_tests"
+Directory: /Users/shlokjain/takshi/build/tests
+"BasicContainerTest.ValueConstruction" start time: Jan 14 17:52 IST
+Output:
+----------------------------------------------------------
+Running main() from /Users/shlokjain/takshi/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BasicContainerTest.ValueConstruction
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BasicContainerTest
+[ RUN      ] BasicContainerTest.ValueConstruction
+[       OK ] BasicContainerTest.ValueConstruction (0 ms)
+[----------] 1 test from BasicContainerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BasicContainerTest.ValueConstruction" end time: Jan 14 17:52 IST
+"BasicContainerTest.ValueConstruction" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/7 Testing: BasicContainerTest.SetValue
+4/7 Test: BasicContainerTest.SetValue
+Command: "/Users/shlokjain/takshi/build/tests/mylib_tests" "--gtest_filter=BasicContainerTest.SetValue" "--gtest_also_run_disabled_tests"
+Directory: /Users/shlokjain/takshi/build/tests
+"BasicContainerTest.SetValue" start time: Jan 14 17:52 IST
+Output:
+----------------------------------------------------------
+Running main() from /Users/shlokjain/takshi/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = BasicContainerTest.SetValue
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from BasicContainerTest
+[ RUN      ] BasicContainerTest.SetValue
+[       OK ] BasicContainerTest.SetValue (0 ms)
+[----------] 1 test from BasicContainerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"BasicContainerTest.SetValue" end time: Jan 14 17:52 IST
+"BasicContainerTest.SetValue" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/7 Testing: TypeTraitsTest.IsSpecializationOf
+5/7 Test: TypeTraitsTest.IsSpecializationOf
+Command: "/Users/shlokjain/takshi/build/tests/mylib_tests" "--gtest_filter=TypeTraitsTest.IsSpecializationOf" "--gtest_also_run_disabled_tests"
+Directory: /Users/shlokjain/takshi/build/tests
+"TypeTraitsTest.IsSpecializationOf" start time: Jan 14 17:52 IST
+Output:
+----------------------------------------------------------
+Running main() from /Users/shlokjain/takshi/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = TypeTraitsTest.IsSpecializationOf
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TypeTraitsTest
+[ RUN      ] TypeTraitsTest.IsSpecializationOf
+[       OK ] TypeTraitsTest.IsSpecializationOf (0 ms)
+[----------] 1 test from TypeTraitsTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"TypeTraitsTest.IsSpecializationOf" end time: Jan 14 17:52 IST
+"TypeTraitsTest.IsSpecializationOf" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/7 Testing: ScopeGuardTest.ExecutesOnDestruction
+6/7 Test: ScopeGuardTest.ExecutesOnDestruction
+Command: "/Users/shlokjain/takshi/build/tests/mylib_tests" "--gtest_filter=ScopeGuardTest.ExecutesOnDestruction" "--gtest_also_run_disabled_tests"
+Directory: /Users/shlokjain/takshi/build/tests
+"ScopeGuardTest.ExecutesOnDestruction" start time: Jan 14 17:52 IST
+Output:
+----------------------------------------------------------
+Running main() from /Users/shlokjain/takshi/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ScopeGuardTest.ExecutesOnDestruction
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScopeGuardTest
+[ RUN      ] ScopeGuardTest.ExecutesOnDestruction
+[       OK ] ScopeGuardTest.ExecutesOnDestruction (0 ms)
+[----------] 1 test from ScopeGuardTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ScopeGuardTest.ExecutesOnDestruction" end time: Jan 14 17:52 IST
+"ScopeGuardTest.ExecutesOnDestruction" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/7 Testing: ScopeGuardTest.DismissPreventsExecution
+7/7 Test: ScopeGuardTest.DismissPreventsExecution
+Command: "/Users/shlokjain/takshi/build/tests/mylib_tests" "--gtest_filter=ScopeGuardTest.DismissPreventsExecution" "--gtest_also_run_disabled_tests"
+Directory: /Users/shlokjain/takshi/build/tests
+"ScopeGuardTest.DismissPreventsExecution" start time: Jan 14 17:52 IST
+Output:
+----------------------------------------------------------
+Running main() from /Users/shlokjain/takshi/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = ScopeGuardTest.DismissPreventsExecution
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScopeGuardTest
+[ RUN      ] ScopeGuardTest.DismissPreventsExecution
+[       OK ] ScopeGuardTest.DismissPreventsExecution (0 ms)
+[----------] 1 test from ScopeGuardTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ScopeGuardTest.DismissPreventsExecution" end time: Jan 14 17:52 IST
+"ScopeGuardTest.DismissPreventsExecution" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jan 14 17:52 IST

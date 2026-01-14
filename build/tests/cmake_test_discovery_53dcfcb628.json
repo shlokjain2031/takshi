@@ -1,0 +1,65 @@
+{
+  "tests": 7,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "VersionTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "HasCorrectVersion",
+          "file": "\/Users\/shlokjain\/takshi\/tests\/test_core.cpp",
+          "line": 4
+        }
+      ]
+    },
+    {
+      "name": "BasicContainerTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "DefaultConstruction",
+          "file": "\/Users\/shlokjain\/takshi\/tests\/test_core.cpp",
+          "line": 11
+        },
+        {
+          "name": "ValueConstruction",
+          "file": "\/Users\/shlokjain\/takshi\/tests\/test_core.cpp",
+          "line": 17
+        },
+        {
+          "name": "SetValue",
+          "file": "\/Users\/shlokjain\/takshi\/tests\/test_core.cpp",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "name": "TypeTraitsTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "IsSpecializationOf",
+          "file": "\/Users\/shlokjain\/takshi\/tests\/test_utils.cpp",
+          "line": 6
+        }
+      ]
+    },
+    {
+      "name": "ScopeGuardTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "ExecutesOnDestruction",
+          "file": "\/Users\/shlokjain\/takshi\/tests\/test_utils.cpp",
+          "line": 11
+        },
+        {
+          "name": "DismissPreventsExecution",
+          "file": "\/Users\/shlokjain\/takshi\/tests\/test_utils.cpp",
+          "line": 20
+        }
+      ]
+    }
+  ]
+}

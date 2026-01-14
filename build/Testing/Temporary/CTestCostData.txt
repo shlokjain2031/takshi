@@ -1,0 +1,8 @@
+VersionTest.HasCorrectVersion 1 0.0102114
+BasicContainerTest.DefaultConstruction 1 0.00836871
+BasicContainerTest.ValueConstruction 1 0.00740383
+BasicContainerTest.SetValue 1 0.00669479
+TypeTraitsTest.IsSpecializationOf 1 0.00635508
+ScopeGuardTest.ExecutesOnDestruction 1 0.00583308
+ScopeGuardTest.DismissPreventsExecution 1 0.00575454
+---
